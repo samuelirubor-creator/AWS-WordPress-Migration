@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+
+# Ansible
+ansible/vars.yml
+ansible/vars.yaml
+ansible/inventory.ini
+wp-config.php
+
+# Credentials and private keys
+*.pem
+*.key
+.env
+.aws/
+.ssh/
+
+# Database backups
+*.sql
+*.sql.gz
