@@ -113,3 +113,11 @@ Completed: December 2026
 Guided hands-on training project demonstrating cloud migration,
 infrastructure provisioning, database restoration and
 configuration management.
+
+## Project Documentation
+
+[Comprehensive Technical Project Report (PDF)](docs/AWS_Migration_Portfolio_Report.pdf)
+
+The report includes infrastructure architecture, system
+architecture, implementation details, troubleshooting
+records, security considerations and deployment screenshots.
