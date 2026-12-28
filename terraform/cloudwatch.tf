@@ -24,6 +24,6 @@ threshold           = 2000000000
 comparison_operator = "LessThanThreshold"
 
 dimensions = {
-DBInstanceIdentifier = aws_db_instance.wordpress_db.id
+DBInstanceIdentifier = aws_db_instance.wordpress_db.identifier
 }
 }
